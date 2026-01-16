@@ -7,3 +7,6 @@ The solution right now is to load LuckPerms without my jar present, then put my 
 <img width="592" height="289" alt="image" src="https://github.com/user-attachments/assets/a54b4b70-2166-4162-8a2d-fb2fdd14740d" />
 
 Set chat-formatter.enabled -> false, and run /lp reloadconfig
+
+## Why is there 2 quit messages?
+Hytale has no available api known to me yet to disable the quit message.
