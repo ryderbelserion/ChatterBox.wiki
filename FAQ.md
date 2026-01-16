@@ -9,4 +9,4 @@ The solution right now is to load LuckPerms without my jar present, then put my 
 Set chat-formatter.enabled -> false, and run /lp reloadconfig
 
 ## Why is there 2 quit messages?
-Hytale has no available api known to me yet to disable the quit message.
+Hytale has no available api known to me yet to disable the existing quit message.
